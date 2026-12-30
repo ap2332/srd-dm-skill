@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill_version": "1.0.0",
+  "campaign_id": null,
+  "title": null,
+  "status": "setup",
+  "language": null,
+  "srd_edition": "5.2.1",
+  "rule_sources": [
+    "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+    "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+  ],
+  "players": [],
+  "player_count": 1,
+  "start_level": 1,
+  "world_setting": null,
+  "main_objective": null,
+  "end_condition": null,
+  "current_chapter": null,
+  "turn_interval_minutes": 30,
+  "report_interval_minutes": 180,
+  "timezone": null,
+  "authorized_usage": null,
+  "last_committed_turn": 0,
+  "last_report_at": null,
+  "next_run_at": null,
+  "schedule_id": null
+}

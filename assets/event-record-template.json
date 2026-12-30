@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "event_id": null,
+  "turn_id": null,
+  "decision_id": null,
+  "type": null,
+  "visibility": "dm",
+  "timestamp": null,
+  "actor_id": null,
+  "srd_edition": "5.2.1",
+  "rule_reference": null,
+  "intent": null,
+  "rolls": [],
+  "effects": [],
+  "outcome": null,
+  "committed": false
+}
