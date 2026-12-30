@@ -67,6 +67,41 @@ Use a compare-and-update operation or an equivalent exclusive lock. Do not overw
 
 Do not mark an event as resolved before the state update is complete. Do not retry a send if its previous delivery is uncertain. Inspect the actual player chat first.
 
+## Condensed campaign save
+
+Keep a human-readable save in `public/summary.md` in addition to the full event log. Update it after each committed turn and when the director requests a save.
+
+1. Read the preceding summary and all events after its last event ID.
+2. Merge the new facts with the preceding summary.
+3. Keep only events with a significant effect on the plot or a long-term or permanent character-state change.
+4. Record the exact current character state and each change since the preceding summary.
+5. Record active quests and their remaining objectives.
+6. Check the summary against the authoritative character and event records.
+7. Save the summary and its last event ID in the same checkpoint.
+
+Do not discard the full event log. A summary does not replace the rules-related state or unresolved action record. Do not include hidden DM facts in a player-facing summary.
+
+Use the campaign language and this format:
+
+- Day: [in-game day]
+- For each character: [name]
+  - HP: [current]/[maximum]
+  - Location: [location]
+  - XP: [previous] to [current]; level change: [yes/no]; level: [level]
+  - Class resources and spell slots: [current/maximum by resource]
+  - Current conditions and their durations: [effects]
+  - Items and currency obtained: [quantities]
+  - Items and currency lost: [quantities]
+- Significant event history: [event descriptions in chronological order]
+- Current quests:
+  - [quest name]
+  - Type: [main / side / other]
+  - [required / optional] [objective and status]
+
+Omit fields that do not apply. Do not omit a field only because its value is zero. Record the complete current inventory in the character sheet even when the summary shows only changes. On a resume, use the summary for continuity and the authoritative records for rule resolution.
+
+Apply the SRD attribution in [NOTICE.md](../NOTICE.md) to any distributed save that includes SRD material.
+
 ## Resume
 
 1. Confirm the director's authorization and the current campaign status.
